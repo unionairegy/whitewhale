@@ -93,10 +93,11 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "LocalBusiness",
+        "@type": "HomeAndConstructionBusiness",
         "@id": "https://whitewhale.maintenance-eg.net/#business",
-        "name": "مركز صيانة أجهزة وايت ويل",
+        "name": "مركز صيانة اجهزة وايت ويل",
         "alternateName": [
+          "مركز صيانة أجهزة وايت ويل",
           "مركز صيانة وايت ويل",
           "خدمة صيانة أجهزة White Whale المنزلية",
           "White Whale Maintenance Cairo Giza Alexandria"
@@ -105,6 +106,10 @@
         "telephone": "+201133705723",
         "priceRange": "$$",
         "image": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+        "hasMap": "https://www.google.com/maps?cid=2968978223008055397",
+        "sameAs": [
+          "https://www.google.com/maps?cid=2968978223008055397"
+        ],
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "شارع شريف سامي، مدينة نصر",
@@ -161,6 +166,35 @@
           { "@type": "AdministrativeArea", "name": "سموحة" },
           { "@type": "AdministrativeArea", "name": "سيدي جابر" },
           { "@type": "AdministrativeArea", "name": "ميامي وسيدي بشر" }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+201133705723",
+            "contactType": "حجز الصيانة",
+            "availableLanguage": "Arabic"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+201156174546",
+            "url": "https://wa.me/201156174546",
+            "contactType": "خدمة العملاء عبر واتساب",
+            "availableLanguage": "Arabic"
+          }
+        ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://whitewhale.maintenance-eg.net/#organization",
+        "name": "مركز صيانة اجهزة وايت ويل",
+        "alternateName": [
+          "مركز صيانة أجهزة وايت ويل",
+          "صيانة أجهزة وايت ويل White Whale"
+        ],
+        "url": "https://whitewhale.maintenance-eg.net/",
+        "logo": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+        "sameAs": [
+          "https://www.google.com/maps?cid=2968978223008055397"
         ]
       },
       {
@@ -168,42 +202,42 @@
         "@id": "https://whitewhale.maintenance-eg.net/#service-washers",
         "name": "صيانة غسالات وايت ويل White Whale",
         "serviceType": "إصلاح وصيانة غسالات الملابس والمجففات",
-        "provider": {"@id": "https://whitewhale.maintenance-eg.net/#business"}
+        "provider": { "@id": "https://whitewhale.maintenance-eg.net/#business" }
       },
       {
         "@type": "Service",
         "@id": "https://whitewhale.maintenance-eg.net/#service-fridges",
         "name": "صيانة ثلاجات وايت ويل White Whale",
         "serviceType": "إصلاح وصيانة الثلاجات",
-        "provider": {"@id": "https://whitewhale.maintenance-eg.net/#business"}
+        "provider": { "@id": "https://whitewhale.maintenance-eg.net/#business" }
       },
       {
         "@type": "Service",
         "@id": "https://whitewhale.maintenance-eg.net/#service-freezers",
         "name": "صيانة ديب فريزر وايت ويل White Whale",
         "serviceType": "إصلاح وصيانة الديب فريزر",
-        "provider": {"@id": "https://whitewhale.maintenance-eg.net/#business"}
+        "provider": { "@id": "https://whitewhale.maintenance-eg.net/#business" }
       },
       {
         "@type": "Service",
         "@id": "https://whitewhale.maintenance-eg.net/#service-cookers",
         "name": "صيانة بوتاجازات وأفران وايت ويل White Whale",
         "serviceType": "إصلاح وصيانة البوتاجازات والأفران",
-        "provider": {"@id": "https://whitewhale.maintenance-eg.net/#business"}
+        "provider": { "@id": "https://whitewhale.maintenance-eg.net/#business" }
       },
       {
         "@type": "Service",
         "@id": "https://whitewhale.maintenance-eg.net/#service-ac",
         "name": "صيانة تكييفات وايت ويل White Whale",
         "serviceType": "إصلاح وصيانة أجهزة التكييف",
-        "provider": {"@id": "https://whitewhale.maintenance-eg.net/#business"}
+        "provider": { "@id": "https://whitewhale.maintenance-eg.net/#business" }
       },
       {
         "@type": "Service",
         "@id": "https://whitewhale.maintenance-eg.net/#service-microwaves-tvs",
         "name": "صيانة ميكروويف وشاشات وايت ويل White Whale",
         "serviceType": "إصلاح وصيانة الميكروويف والشاشات",
-        "provider": {"@id": "https://whitewhale.maintenance-eg.net/#business"}
+        "provider": { "@id": "https://whitewhale.maintenance-eg.net/#business" }
       },
       {
         "@type": "FAQPage",
@@ -214,7 +248,7 @@
             "name": "ما طبيعة مركز صيانة أجهزة وايت ويل وما الخدمات التي يقدمها؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "مركز صيانة أجهزة وايت ويل هو مركز فني ومحلي مستقل وليس توكيلاً رسمياً لشركة White Whale، ويقدم فحص وإصلاح غسالات الملابس، الثلاجات، الديب فريزر، البوتاجازات والأفران، التكييفات، الميكروويف، والشاشات في القاهرة والجيزة والإسكندرية."
+              "text": "مركز صيانة اجهزة وايت ويل هو مركز فني ومحلي مستقل وليس توكيلاً رسمياً لشركة White Whale، ويقدم فحص وإصلاح غسالات الملابس، الثلاجات، الديب فريزر، البوتاجازات والأفران، التكييفات، الميكروويف، والشاشات في القاهرة والجيزة والإسكندرية."
             }
           },
           {
@@ -295,19 +329,19 @@
         "@type": "WebSite",
         "@id": "https://whitewhale.maintenance-eg.net/#website",
         "url": "https://whitewhale.maintenance-eg.net/",
-        "name": "صيانة أجهزة وايت ويل",
+        "name": "مركز صيانة اجهزة وايت ويل",
         "inLanguage": "ar-EG",
-        "publisher": {"@id": "https://whitewhale.maintenance-eg.net/#business"}
+        "publisher": { "@id": "https://whitewhale.maintenance-eg.net/#organization" }
       },
       {
         "@type": "WebPage",
         "@id": "https://whitewhale.maintenance-eg.net/#webpage",
         "url": "https://whitewhale.maintenance-eg.net/",
-        "name": "صيانة أجهزة وايت ويل | خدمة منزلية",
+        "name": "صيانة أجهزة وايت ويل | خدمة منزلية 01133705723",
         "inLanguage": "ar-EG",
-        "isPartOf": {"@id": "https://whitewhale.maintenance-eg.net/#website"},
-        "about": {"@id": "https://whitewhale.maintenance-eg.net/#business"},
-        "mainEntity": {"@id": "https://whitewhale.maintenance-eg.net/#business"}
+        "isPartOf": { "@id": "https://whitewhale.maintenance-eg.net/#website" },
+        "about": { "@id": "https://whitewhale.maintenance-eg.net/#business" },
+        "mainEntity": { "@id": "https://whitewhale.maintenance-eg.net/#business" }
       }
     ]
   }
@@ -348,6 +382,9 @@
 
       <!-- Header Action Buttons -->
       <div class="flex items-center gap-2 sm:gap-3">
+        <a href="#codes-table-section" class="hidden lg:inline-flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold px-3.5 py-2.5 rounded-xl text-sm transition-all">
+          <span>أكواد الأعطال</span>
+        </a>
         <a href="https://wa.me/201156174546" target="_blank" rel="noopener" class="hidden md:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2.5 rounded-xl shadow-sm text-sm transition-all">
           <i class="fa-brands fa-whatsapp text-lg"></i>
           <span>واتساب فني</span>
@@ -564,6 +601,102 @@
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- جدول أكواد الأعطال والتحذير والبوكس القصير -->
+  <section id="codes-table-section" class="py-14 px-4 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-10">
+        <span class="text-xs sm:text-sm font-bold text-wwBlue uppercase tracking-wider">دليل رموز الأعطال</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2">
+          أكواد أعطال أجهزة وايت ويل وطرق المعالجة
+        </h2>
+        <p class="text-slate-600 text-sm max-w-2xl mx-auto mt-2">
+          توضيح لكود العطل في أجهزة وايت ويل ودلالته وخطوات فحصه ومعالجته
+        </p>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm bg-white">
+        <table class="w-full text-right border-collapse min-w-[700px] text-xs sm:text-sm">
+          <thead class="bg-slate-100 border-b-2 border-slate-300 text-slate-900">
+            <tr>
+              <th class="p-4 font-extrabold">نوع كود العطل</th>
+              <th class="p-4 font-extrabold">رمز الكود والدائرة</th>
+              <th class="p-4 font-extrabold">توضيح دلالة كود العطل</th>
+              <th class="p-4 font-extrabold">طرق المعالجة الفنية</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-slate-700">
+            <tr class="hover:bg-slate-50">
+              <td class="p-4 font-bold text-slate-900">كود عطل غسالة وايت ويل</td>
+              <td class="p-4"><span class="inline-block bg-sky-50 border border-sky-200 text-wwDarkBlue font-extrabold px-2.5 py-1 rounded-md text-xs mb-1">كود F05 / F11</span><br><span class="text-xs text-slate-500">دائرة الصرف والطرد</span></td>
+              <td class="p-4">كود عطل غسالة وايت ويل يدل على عدم تصريف المياه خلال المدة المحددة أو بطء الطرد أو وجود انسداد في مسار المياه.</td>
+              <td class="p-4">فصل الكهرباء، تنظيف فلتر الطلمبة من الشوائب، فحص خرطوم الصرف من الانثناء أو الانسداد، وقياس كفاءة طلمبة الصرف وتوصيلاتها.</td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="p-4 font-bold text-slate-900">كود عطل غسالة وايت ويل</td>
+              <td class="p-4"><span class="inline-block bg-sky-50 border border-sky-200 text-wwDarkBlue font-extrabold px-2.5 py-1 rounded-md text-xs mb-1">كود H20 / F01</span><br><span class="text-xs text-slate-500">دائرة تغذية المياه والضغط</span></td>
+              <td class="p-4">كود عطل غسالة وايت ويل يظهر عند تأخر دخول المياه أو عدم وصولها للمستوى المطلوب أو خلل في صمام الدخول وحساس المستوى.</td>
+              <td class="p-4">التأكد من فتح محبس المياه وضغط الشبكة، تنظيف مصفاة صمام الدخول، وفحص ملف الصمام وحساس مستوى المياه والكارتة.</td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="p-4 font-bold text-slate-900">كود عطل غسالة وايت ويل</td>
+              <td class="p-4"><span class="inline-block bg-sky-50 border border-sky-200 text-wwDarkBlue font-extrabold px-2.5 py-1 rounded-md text-xs mb-1">كود F07 / F08</span><br><span class="text-xs text-slate-500">دائرة التسخين والحساسات</span></td>
+              <td class="p-4">كود عطل غسالة وايت ويل يرتبط بمشكلة في تسخين المياه أو قراءة حساس الحرارة أو تلامس دائرة التسخين في الكارتة.</td>
+              <td class="p-4">قياس مقاومة الهيتر وحساس الحرارة، فحص أطراف الأسلاك والتوصيلات، واختبار دائرة التسخين على الكارتة الإلكترونية.</td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="p-4 font-bold text-slate-900">كود عطل غسالة وايت ويل</td>
+              <td class="p-4"><span class="inline-block bg-sky-50 border border-sky-200 text-wwDarkBlue font-extrabold px-2.5 py-1 rounded-md text-xs mb-1">كود F01 / F02 / F06</span><br><span class="text-xs text-slate-500">دائرة المحرك والكنترول</span></td>
+              <td class="p-4">كود عطل غسالة وايت ويل يدل على توقف دوران الحلة أو ضعف العصر أو خلل في حساس السرعة وقفل الباب ولوحة التحكم.</td>
+              <td class="p-4">فحص المحرك ومكونات الحركة والمساعدين، اختبار قفل الباب وحساس السرعة، ومراجعة مسارات الكارتة والتوصيلات الكهربائية.</td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="p-4 font-bold text-slate-900">كود عطل ثلاجة وديب فريزر وايت ويل</td>
+              <td class="p-4"><span class="inline-block bg-sky-50 border border-sky-200 text-wwDarkBlue font-extrabold px-2.5 py-1 rounded-md text-xs mb-1">كود A1 / A2</span><br><span class="text-xs text-slate-500">دائرة التبريد وتوزيع الهواء</span></td>
+              <td class="p-4">كود عطل ثلاجة وايت ويل يشير إلى ارتفاع درجة الحرارة عن المعدل المضبوط أو ضعف التبريد والتجميد في الكابينة أو الفريزر.</td>
+              <td class="p-4">مراجعة إحكام الأبواب وحالة الجوانات، التأكد من عدم حجب فتحات الهواء، وفحص المروحة وكفاءة دورة التبريد والضاغط.</td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="p-4 font-bold text-slate-900">كود عطل ثلاجة وديب فريزر وايت ويل</td>
+              <td class="p-4"><span class="inline-block bg-sky-50 border border-sky-200 text-wwDarkBlue font-extrabold px-2.5 py-1 rounded-md text-xs mb-1">كود F03 / dF</span><br><span class="text-xs text-slate-500">دائرة الحساسات وإذابة الثلج</span></td>
+              <td class="p-4">كود عطل ثلاجة وايت ويل يرتبط بتراكم الثلج على المبخر أو الأدراج أو عدم انتظام دورة الديفروست وقراءات الحساسات.</td>
+              <td class="p-4">فحص حساسات التبريد والإذابة، اختبار سخان الديفروست والفيوز الحراري، وتسليك مجرى تصريف مياه الإذابة.</td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="p-4 font-bold text-slate-900">كود عطل تكييف وايت ويل</td>
+              <td class="p-4"><span class="inline-block bg-sky-50 border border-sky-200 text-wwDarkBlue font-extrabold px-2.5 py-1 rounded-md text-xs mb-1">كود E1 / E4 / E6</span><br><span class="text-xs text-slate-500">دائرة الحساسات والوحدة</span></td>
+              <td class="p-4">كود عطل تكييف وايت ويل يدل على خلل في حساس الغرفة أو الكويل أو اتصال الوحدة الداخلية والخارجية أو ضعف التبريد.</td>
+              <td class="p-4">فحص حساسات الحرارة والتوصيلات بين الوحدتين، مراجعة المراوح والكباس ومستوى الفريون وتصريف المياه.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- تحذير مباشر تحت الجدول -->
+      <div class="mt-5 bg-red-50 border border-red-200 border-r-4 border-r-red-600 rounded-2xl p-5">
+        <h4 class="text-red-900 font-black text-base mb-1">توقف فورًا ولا تجرب بنفسك في هذه الحالات</h4>
+        <p class="text-red-800 text-xs sm:text-sm leading-relaxed">
+          أوقف تشغيل الجهاز فورًا وافصل مصدر الكهرباء أو الغاز دون محاولة تشغيل متكررة عند ظهور: رائحة احتراق أو سخونة غير طبيعية في الفيشة أو الكابل، تسريب مياه قريب من التوصيلات الكهربائية، وجود شرر أو قفلة كهربائية، أو أي رائحة غاز أو ارتفاع مفاجئ في حرارة الفرن أو الجهاز، ثم سجل كود العطل الظاهر واطلب الفحص الفني المتخصص.
+        </p>
+      </div>
+
+      <!-- بوكس قصير ومباشر لخدمة الـ AI والعميل -->
+      <div id="quick-ai-guide" class="mt-4 bg-slate-50 border border-slate-200 border-r-4 border-r-wwBlue rounded-2xl p-5 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div>
+          <h4 class="text-slate-900 font-extrabold text-sm sm:text-base mb-1">حالات عادية تحصل في الشغل اليومي</h4>
+          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            ساعات الغسالة تقف أو تبطّئ العصر لو الغسيل مكلكع أو ضغط المية ضعيف، أو التبريد يضعف مؤقتًا بعد فصل النور أو فتح الباب كتير—لو الكود أو المشكلة كملت اطلب فحص.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-slate-900 font-extrabold text-sm sm:text-base mb-1">تجهّز إيه قبل ما الفني ييجي؟</h4>
+          <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            صوّر الموديل وكود الخطأ لو ظاهر، ووسّع مساحة كويسة حوالين الجهاز في القاهرة أو الجيزة أو الإسكندرية عشان الفني يفحص ويحدد السبب الفعلي بسرعة.
+          </p>
+        </div>
       </div>
     </div>
   </section>
