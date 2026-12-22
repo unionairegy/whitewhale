@@ -85,6 +85,141 @@
         box-shadow: 0 0 0 0 rgba(2, 132, 199, 0);
       }
     }
+
+    /* White Whale customer reviews — two fixed, responsive rows */
+    .ww-customer-reviews {
+      padding: 3.5rem 1rem;
+      background: #f1f5f9;
+      border-top: 1px solid #e2e8f0;
+      scroll-margin-top: 100px;
+    }
+    .ww-customer-reviews .ww-review-inner {
+      max-width: 72rem;
+      margin: 0 auto;
+    }
+    .ww-customer-reviews .ww-review-header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .ww-customer-reviews .ww-review-header h2 {
+      color: #0f172a;
+      font-size: clamp(1.35rem, 3vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.4;
+    }
+    .ww-customer-reviews .ww-review-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 1.25rem;
+      border-radius: 16px;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 1.25rem;
+    }
+    .ww-customer-reviews .ww-review-score {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .65rem;
+    }
+    .ww-customer-reviews .ww-review-score strong {
+      font-size: 1.75rem;
+      font-weight: 900;
+      line-height: 1;
+      color: #0f172a;
+    }
+    .ww-customer-reviews .ww-review-stars {
+      color: #a15c00;
+      font-size: 1.15rem;
+      line-height: 1.4;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+    .ww-customer-reviews .ww-review-caption {
+      color: #64748b;
+      font-size: .82rem;
+      font-weight: 600;
+    }
+    .ww-customer-reviews .ww-review-map-link {
+      color: #0369a1;
+      font-size: .9rem;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .ww-customer-reviews .ww-review-map-link:focus-visible {
+      outline: 3px solid #0284c7;
+      outline-offset: 4px;
+    }
+    .ww-customer-reviews .ww-review-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 1rem;
+    }
+    .ww-customer-reviews .ww-review-card {
+      flex: 0 0 calc((100% - 2rem) / 3);
+      min-width: 0;
+      min-height: 180px;
+      padding: 1.25rem;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(15,23,42,.05);
+      display: flex;
+      flex-direction: column;
+      gap: .65rem;
+    }
+    .ww-customer-reviews .ww-review-person {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      min-width: 0;
+    }
+    .ww-customer-reviews .ww-review-avatar {
+      display: grid;
+      place-items: center;
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: .85rem;
+      font-weight: 800;
+    }
+    .ww-customer-reviews .ww-review-person strong {
+      color: #0f172a;
+      font-size: 1rem;
+      font-weight: 800;
+      overflow-wrap: anywhere;
+    }
+    .ww-customer-reviews .ww-review-text {
+      margin: 0;
+      color: #334155;
+      font-size: .95rem;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+    }
+    .ww-customer-reviews .ww-review-footer {
+      text-align: center;
+      margin-top: 1.25rem;
+    }
+    @media (max-width: 900px) {
+      .ww-customer-reviews .ww-review-card {
+        flex-basis: calc((100% - 1rem) / 2);
+      }
+    }
+    @media (max-width: 600px) {
+      .ww-customer-reviews { padding: 2rem 1rem; }
+      .ww-customer-reviews .ww-review-card { flex-basis: 100%; }
+      .ww-customer-reviews .ww-review-summary { padding: .9rem; }
+    }
+
   </style>
 
   <!-- Unified JSON-LD Schema Graph -->
@@ -409,7 +544,7 @@
           خدمات منزلية متنقلة تغطي القاهرة، الجيزة والإسكندرية
         </div>
 
-        <h1 class="text-2xl sm:text-4xl md:text-5xl font-black text-white leading-tight mb-4">
+        <h1 class="text-2xl sm:text-4xl md:text-5xl font-black text-white leadinag-tight mb-4">
           مركز صيانة أجهزة <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-300 to-amber-200">White Whale</span> وايت ويل
         </h1>
         
@@ -698,6 +833,82 @@
           </p>
         </div>
       </div>
+    </div>
+  </section>
+
+
+  <!-- Customer Reviews — public Google Maps review excerpts -->
+  <section id="customer-reviews-section" class="ww-customer-reviews" aria-labelledby="ww-review-title">
+    <div class="ww-review-inner">
+      <div class="ww-review-header">
+        <h2 id="ww-review-title">تقييمات وآراء عملاء مركز صيانة وايت ويل</h2>
+      </div>
+      <div class="ww-review-summary">
+        <div class="ww-review-score">
+          <strong dir="ltr">5.0</strong>
+          <span class="ww-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</span>
+          <span class="ww-review-caption">من 5 مراجعات على خرائط Google</span>
+        </div>
+        <a class="ww-review-map-link" href="https://maps.app.goo.gl/9nnQUegBYN6M6mNM8" target="_blank" rel="noopener noreferrer">عرض جميع المراجعات على Google ←</a>
+      </div>
+      <div class="ww-review-grid" aria-label="مراجعات عملاء مركز صيانة وايت ويل">
+        <article class="ww-review-card">
+          <div class="ww-review-person">
+            <span class="ww-review-avatar" aria-hidden="true" dir="ltr">RM</span>
+            <div>
+              <strong dir="auto">Rasha Moktar</strong>
+              <p class="ww-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="ww-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="ww-review-text">… مواعيد محترمة واداء ممتاذ شكرا</p>
+        </article>
+        <article class="ww-review-card">
+          <div class="ww-review-person">
+            <span class="ww-review-avatar" aria-hidden="true" dir="ltr">MF</span>
+            <div>
+              <strong dir="auto">Mohamed Fouad</strong>
+              <p class="ww-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="ww-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="ww-review-text">… فنين علي مستوه ومواعيد محترمه شكرا جدا</p>
+        </article>
+        <article class="ww-review-card">
+          <div class="ww-review-person">
+            <span class="ww-review-avatar" aria-hidden="true" dir="ltr">MS</span>
+            <div>
+              <strong dir="auto">Mohamed Saeed</strong>
+              <p class="ww-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="ww-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="ww-review-text">… ناس قمه الاحترام والذوق</p>
+        </article>
+        <article class="ww-review-card">
+          <div class="ww-review-person">
+            <span class="ww-review-avatar" aria-hidden="true" dir="ltr">OF</span>
+            <div>
+              <strong dir="auto">omar fouad</strong>
+              <p class="ww-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="ww-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="ww-review-text">… صلحو الثلاجه في نفس اليوم</p>
+        </article>
+        <article class="ww-review-card">
+          <div class="ww-review-person">
+            <span class="ww-review-avatar" aria-hidden="true" dir="ltr">IF</span>
+            <div>
+              <strong dir="auto">Ibrahim Fouad</strong>
+              <p class="ww-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="ww-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="ww-review-text">شركة محترمة</p>
+        </article>
+      </div>
+      <p class="ww-review-footer ww-review-caption">5 مقتطفات من المراجعات • تم الاطلاع في 22 ديسمبر 2026</p>
     </div>
   </section>
 
